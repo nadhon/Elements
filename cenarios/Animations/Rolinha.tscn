@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ipy4mh5okm3j"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k540s"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1732897341]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=552625437]
+sprite_frames = SubResource("SpriteFrames_k540s")
+animation = &"Idle"
